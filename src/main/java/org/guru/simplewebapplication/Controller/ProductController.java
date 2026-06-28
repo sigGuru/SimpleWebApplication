@@ -29,4 +29,15 @@ public class ProductController {
     public void addProduct(@RequestBody Product prod){
         productService.setProducts(prod);
     }
+
+    @PutMapping("/products")
+    public void updateproduct(@RequestBody Product prod){
+        productService.updateproduct(prod);
+    }
+
+    @DeleteMapping("/products/{prodId}")
+    public void deleteproduct(@PathVariable int prodId){
+        productService.deleteProduct(prodId);
+    }
+
 }
